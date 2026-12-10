@@ -1,5 +1,39 @@
 # Session Notes
 
+## 2026-12-10 — December lineup: Colombia, Ethiopia, Bali
+
+### Accomplished
+- **`content/menu.json` rotated to DECEMBER 2026** (month `2026-12`). Briefings pasted by Bryon in
+  chat (Burman copy), rewritten in his voice with a little research on top:
+  - `miraflores-gigante` — Colombia Huila Finca Miraflores Washed. Tres Esquinas, Gigante,
+    1,600–1,900 masl, Castillo, three generations, hand-sorted. Roast 3. Journey lands on Gigante
+    facing the Cordillera Oriental (bearing 80). Look-arounds: San Agustín Archaeological Park,
+    Tatacoa Desert (Cuzco side, near the observatories).
+  - `guji-natural` — Ethiopia Guji Highlands Natural (Grade 3). Oromia, 1,800–2,200 masl,
+    landrace/heirloom, vertisol, Guji/Oromo forest protection, Gada system. Roast 3. Journey lands
+    near Hambela in the Guji highlands. Look-arounds (Oromia theme): Sanetti Plateau in Bale
+    Mountains (15 km radius, Ethiopian wolves), Wenchi crater lake, Meskel Square in Addis.
+  - `bali-highlands-blend` — Indonesia Bali Kintamani Highlands Blend (wet-hulled + natural from
+    one operation, Mokka/Java idea). 1,200–1,500 masl, Subak Abian, 2008 GI. Roast 3. Journey
+    lands on the Batur caldera rim. Look-arounds: Penelokan viewpoint, Tegallalang terraces,
+    Tanah Lot, Uluwatu. Bali has official Google coverage, so these should walk.
+- Travel captions this month: Colombia "south, 2,700 miles", Ethiopia "northeast, 7,500",
+  Bali "northwest, 9,900" (over the pole).
+
+### Still open
+- **Header art pending.** Bryon pasted three paintings into chat (Bali: split day/night volcano
+  erupting strawberries and chocolate with a Kintamani dog; Ethiopia: Oromo-fable animals
+  drinking coffee under a tree; Colombia: San Agustín statues holding a cup) but they arrived as
+  inline images, not files, so nothing landed on disk. All three `header` fields are `""` until
+  the files come through. Planned names: `gigante-colombia.jpg`, `guji-ethiopia.jpg`,
+  `kintamani-bali.jpg`, 4:3 crops, progressive JPEG q82, like last month.
+- No pano pins again (no Maps key reachable from the cloud container). Ethiopia has no official
+  Street View, so the three Oromia stops ride on user 360s; Sanetti got a wide radius on purpose.
+- **Google Maps billing**: in November every look-around rendered inverted with a "For
+  development purposes only" watermark, which is Google's billing-problem signal, not a code
+  issue. Bryon was going to fix it in the Cloud console. Unverified whether it is fixed.
+- Headless check was local only (cards + build). Flyovers and look-arounds not exercised.
+
 ## 2026-10-24 — November lineup: China, Kenya, Guatemala
 
 ### Accomplished

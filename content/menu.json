@@ -1,6 +1,6 @@
 {
-  "month": "2026-11",
-  "monthLabel": "NOVEMBER 2026",
+  "month": "2026-12",
+  "monthLabel": "DECEMBER 2026",
   "deliveryDay": "",
   "venmo": "Bryon-Skvor",
   "bagSize": "16 oz",
@@ -8,159 +8,186 @@
   "bagPriceShip": 26,
   "coffees": [
     {
-      "slug": "black-sheep-ximeng",
-      "name": "China Yunnan Black Sheep Double Anaerobic",
-      "origin": "Ximeng county, Pu'er, Yunnan, China",
-      "station": "Wa hill farms · Torch Coffee",
-      "elevation": "1,400–1,600 masl",
-      "variety": "Catimor",
-      "process": "Double anaerobic natural · 30-day cycle",
-      "processNote": "This one is the odd sheep of the month, and the name is honest about it. The cherries are dried partway, then sealed whole into tanks with the oxygen shut out for about three weeks, then dried again to finish. Two rounds of fermentation is where the booze and the spice come from, and it is a lot. Roast it light and the cup goes wild and fruity. Push it to a strong medium and it turns toward rum, oak, and cocoa. Either way, strong fermentation is not for everyone, and I would rather tell you that now than have you wonder what happened to your mug.",
+      "slug": "miraflores-gigante",
+      "name": "Colombia Huila Finca Miraflores Washed",
+      "origin": "Tres Esquinas, Gigante, Huila, Colombia",
+      "station": "Finca Miraflores · family farm",
+      "elevation": "1,600–1,900 masl",
+      "variety": "Castillo",
+      "process": "Washed · hand-sorted bean by bean",
+      "processNote": "This is the classic Colombian way, done by a family that has had three generations to get it right. Cherries are picked selectively at full ripeness, pulped the same day, fermented to loosen the fruit, washed clean, and dried. Then comes the part most farms skip: every lot is sorted by hand, bean by bean, before it leaves the farm. Castillo is Colombia's own variety, bred by the national coffee research center to stand up to leaf rust, and in the right hands at this altitude it gives you a cup that is sweet, bright, and clean all the way down.",
       "notes": [
-        "red fruit",
-        "boozy spice",
-        "oak",
-        "cocoa"
-      ],
-      "roastLevel": 2.5,
-      "price": null,
-      "soldOut": false,
-      "plate": "",
-      "header": "/assets/headers/ximeng-china.jpg",
-      "aboutFarm": "Most people do not picture China when they picture coffee, but Yunnan has been growing it for over a century, since French missionaries planted the first trees in the 1890s, and today nearly all of China's coffee comes from these mountains. Ximeng is a Wa autonomous county in the far southwest of Pu'er, the prefecture better known the world over for its tea, hard against the border with Myanmar. The Wa farms here sit between 1,400 and 1,600 meters in steep, wet, forested hills, and the Catimor they grow was planted for its toughness against leaf rust, which is exactly why it needs processing this bold to show what it can do.\n\nTorch Coffee has worked out of Pu'er for over a decade, started by an American coffee educator named Marty Pollack and his partners, and it runs a roasting floor, a lab, and a training school that teaches the farmers around it to cup their own coffee. Their whole approach is crop to cup, which in Yunnan means fixing the part between the farm and the port that used to swallow all the quality. Black Sheep is their experiment lot, the one that breaks every rule the washed Yunnan coffees follow, and I brought it in because I have never tasted anything from China like it.",
-      "journey": {
-        "label": "Ximeng · Pu'er, Yunnan, China",
-        "lngLat": [
-          99.59,
-          22.64
-        ],
-        "zoom": 10.8,
-        "pitch": 62,
-        "bearing": 240,
-        "story": "This is about as far from Oberlin as coffee grows. Ximeng is Wa country, a county of forested ridges in the southwest corner of Yunnan where the hills run straight on into Myanmar's Shan State. The Wa farms sit between 1,400 and 1,600 meters, wet most of the year, and the coffee leaves through Pu'er, the city that gave its name to the famous aged tea. To the west the border hills climb toward the Awa Mountains.",
-        "lookArounds": [
-          {
-            "label": "Walk the Great Wall",
-            "lngLat": [
-              116.5704,
-              40.4319
-            ],
-            "radius": 1500,
-            "note": "The Great Wall at Mutianyu, in the mountains about 70 kilometers northeast of Beijing. This stretch is Ming dynasty, built in the 1400s on an older foundation, with 22 watchtowers along a ridge of about two kilometers. It is a long way from the coffee, nearly the whole length of the country, but you cannot come to China and not walk it. Drag to look around; the arrows move you along the wall."
-          },
-          {
-            "label": "Downtown Kunming",
-            "lngLat": [
-              102.7118,
-              25.0389
-            ],
-            "radius": 600,
-            "note": "Kunming, the capital of Yunnan, called the Spring City for weather that stays mild all year at 1,900 meters. These are the Golden Horse and Jade Rooster archways in the middle of downtown, where the streets fill up at night. Every coffee that leaves Yunnan by air comes through here."
-          }
-        ]
-      }
-    },
-    {
-      "slug": "rui-ruiru-anaerobic",
-      "name": "Kenya Nyeri Rui Ruiru Anaerobic Natural",
-      "origin": "Mathira, Nyeri County, Kenya",
-      "station": "Rui Ruiru factory · Torch Coffee",
-      "elevation": "1,800–2,000 masl",
-      "variety": "SL28 · SL34 · Ruiru 11",
-      "process": "Anaerobic natural · raised-bed dried",
-      "processNote": "Kenya built its reputation on washed coffee, which uses a lot of water, and water is getting precious in the hills. This lot skips the washing entirely. The whole cherries go into sealed tanks with no oxygen for about six days, then onto raised beds where they dry in the fruit for close to a month. The fruit cooks the sugar into the seed, so what you get is red berry jam and bright orange instead of the blackcurrant you may expect from Kenya, with a dark chocolate base that gets deeper the further you take the roast.",
-      "notes": [
-        "red berry jam",
-        "bright orange",
-        "dark chocolate"
+        "sweet",
+        "bright",
+        "clean"
       ],
       "roastLevel": 3,
       "price": null,
       "soldOut": false,
       "plate": "",
-      "header": "/assets/headers/nyeri-kenya.jpg",
-      "aboutFarm": "Nyeri sits in the high country between Mount Kenya and the Aberdare Range, on red volcanic soil that is about as good as coffee dirt gets. Rui Ruiru is a factory, which is what Kenyans call a washing station, in the Mathira area east of Nyeri town, taking cherry from a few hundred smallholders who each farm a small patch of trees between 1,800 and 2,000 meters. The varieties are the Kenyan classics, SL28 and SL34, the ones that give the country its bright, juicy reputation, plus Ruiru 11, bred locally for disease resistance.\n\nThe factory has a comeback story. The cooperative that ran it folded in 2014 and the place was left to fall apart for years. In 2020 the farmers around it, led by the village headman, got backing from the county and the Ministry of Agriculture and partnered with a group called Crowd Farm Africa to rebuild it and bring the cherry back. Torch Coffee, the same Yunnan outfit behind this month's China lot, has been working with them on these anaerobic naturals, which is how a tiny revived station in Nyeri ended up doing some of the most experimental processing in Kenya.",
+      "header": "",
+      "aboutFarm": "Finca Miraflores sits in Tres Esquinas, a rural corner of the Gigante municipality in Huila, with coffee planted between 1,600 and 1,900 meters. It is a family farm in the plain sense: three generations have worked this ground, and the knowledge has been handed down with the land, from how to read a ripe cherry to how long to leave the tank. They farm with the Andean forest in mind, keeping the birds and the shade and the water clean, and they finish every lot by sorting it by hand so nothing goes in the bag that should not be there.\n\nHuila is the most decorated coffee department in Colombia, and it is not close. The Andes split into three ranges here and the Magdalena River, the biggest in the country, is born between them. Gigante sits on the left bank of that river, between the Cordillera Oriental and the Matambo hill, on volcanic soil with plenty of rain and the altitude to ripen cherry slowly. Year after year the Colombian Cup of Excellence is mostly a list of Huila farms, and the bright, sweet, aromatic cup this region is known for is exactly what this one does.",
       "journey": {
-        "label": "Rui Ruiru · Mathira, Nyeri, Kenya",
+        "label": "Finca Miraflores · Gigante, Huila, Colombia",
         "lngLat": [
-          37.1,
-          -0.4
+          -75.56,
+          2.39
+        ],
+        "zoom": 11,
+        "pitch": 62,
+        "bearing": 80,
+        "story": "Huila is where the Andes split in three and the Magdalena River starts its long run north to the Caribbean. Gigante sits on the river's left bank in the middle of the department, with the Cordillera Oriental climbing straight ahead to the east and the farms of Tres Esquinas tucked into its lower folds between 1,600 and 1,900 meters. Most of the coffees that win Colombia's Cup of Excellence come from hills like these.",
+        "lookArounds": [
+          {
+            "label": "Stand among the statues of San Agustín",
+            "lngLat": [
+              -76.2866,
+              1.8836
+            ],
+            "radius": 1500,
+            "note": "San Agustín Archaeological Park, in the hills at the head of the Magdalena valley in southern Huila. Hundreds of stone figures stand here, carved between about 1 and 900 AD by a culture that left no written record, guarding burial mounds across the ridges. It is the largest collection of megalithic statues in South America and a UNESCO World Heritage Site since 1995. Nobody is sure who they were."
+          },
+          {
+            "label": "Walk the Tatacoa Desert",
+            "lngLat": [
+              -75.165,
+              3.232
+            ],
+            "radius": 3000,
+            "note": "The Tatacoa Desert, an hour north of Neiva, which is not really a desert at all but a dry tropical forest eroded into red and grey canyons. The Cuzco side is rust red, Los Hoyos is grey, and the ground is full of fossils. With no light pollution and the equator a couple of degrees away, the observatories here show both the northern and southern skies in one night. Drag up to look at the ridgelines."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "guji-natural",
+      "name": "Ethiopia Guji Highlands Natural",
+      "origin": "Guji zone, Oromia, southern Ethiopia",
+      "station": "Smallholders · central drying stations",
+      "elevation": "1,800–2,200 masl",
+      "variety": "Landrace & heirloom",
+      "process": "Natural · sun-dried in the cherry",
+      "processNote": "Harvest runs from October into February. During those months the smallholders carry their cherry down to a local processing station, or sell it to a larger estate that dries it alongside its own crop. Either way the fruit stays on the bean the whole time it dries, which is where the dried fruit and the creamy body come from. This is a Grade 3 natural, which means lots from several stations blended for balance rather than a single showpiece. Next to a Grade 1 it is a thicker, stronger, darker cup with less acidity, closer to a Yemen than to the floral Ethiopias you may know, and it costs a good deal less for it. I think that is a fine trade.",
+      "notes": [
+        "dried fruit",
+        "chocolate",
+        "earthy",
+        "creamy"
+      ],
+      "roastLevel": 3,
+      "price": null,
+      "soldOut": false,
+      "plate": "",
+      "header": "",
+      "aboutFarm": "Guji is a zone in the south of Oromia, Ethiopia's largest region, and the coffee here comes from growers working small plots between 1,800 and 2,200 meters. The trees are the old regional landraces and local heirloom varieties, all arabica, the kind that have been growing in these forests longer than anyone has been naming them. The soil is vertisol, a dark clay that swells with the rains and cracks in the dry season, and it holds nutrients the way the forest holds water.\n\nIn parts of the Guji highlands the farms begin around 2,000 meters and keep climbing, and much of the land above them is still primary forest. The Guji people are part of the Oromo nation, and for generations they have organized themselves to keep that forest standing against logging and mining, governing through the Gada system, a traditional democratic order so old and so particular that UNESCO put it on its heritage list. The coffee grows in the shade that work has protected. Ethiopia is where arabica began, and this is about as close to the source as a bag of coffee gets.",
+      "journey": {
+        "label": "Guji highlands · Oromia, Ethiopia",
+        "lngLat": [
+          38.7,
+          5.9
         ],
         "zoom": 10.6,
         "pitch": 62,
-        "bearing": 40,
-        "story": "Nyeri is where Kenyan coffee started earning its name, in the saddle of high ground between Mount Kenya and the Aberdares, almost exactly on the equator. The Rui Ruiru factory sits in Mathira, where a few hundred smallholders bring cherry down from trees planted in red volcanic soil at close to 2,000 meters. Straight ahead, the glaciers of Mount Kenya climb past 5,000 meters.",
+        "bearing": 150,
+        "story": "This is the homeland of arabica. The Guji highlands rise out of southern Oromia in a tangle of forested ridges, and the coffee plots are small clearings in that forest, most of them above 2,000 meters. The Guji people, part of the Oromo nation, have kept the primary forest around them standing for generations, and the trees that shade these farms are the result. To the southeast the ridges run on toward Shakiso and the gold country.",
         "lookArounds": [
           {
-            "label": "Drive the Maasai Mara",
+            "label": "Cross the roof of Africa",
             "lngLat": [
-              35.2473,
-              -1.5853
+              39.75,
+              6.85
             ],
-            "radius": 8000,
-            "note": "The Maasai Mara National Reserve, 1,500 square kilometers of open savanna in the southwest of the country that runs on into the Serengeti. Every year from about July to October more than a million wildebeest cross the Mara River here on the Great Migration, with the crocodiles waiting. Google drove the tracks of the reserve in 2019, so the arrows let you drive it too. Look for the lions."
+            "radius": 15000,
+            "note": "The Sanetti Plateau in Bale Mountains National Park, a few hours east of Guji in the same Oromia region. At 4,000 meters this is the largest stretch of alpine ground on the continent, and the road across it is the highest in Africa. It is the last stronghold of the Ethiopian wolf, the rarest wild dog on earth, hunting giant mole rats among the heather. Look for the red fur."
           },
           {
-            "label": "Stand on Mount Kenya",
+            "label": "Row out on Wenchi crater lake",
             "lngLat": [
-              37.3105,
-              -0.1521
+              37.88,
+              8.78
             ],
-            "radius": 3000,
-            "note": "Point Lenana, the trekking summit of Mount Kenya at 4,985 meters, with the twin rock peaks of Batian and Nelion above it. The Kikuyu call the mountain Kirinyaga and the coffee grows on its lower slopes, so this is the view from above the farms. One local-shot 360 from the top."
+            "radius": 4000,
+            "note": "Wenchi, a crater lake inside an extinct volcano in the Oromia highlands west of Addis Ababa, nearly 3,000 meters up. The lake sits 450 meters below the rim and there is a small monastery on the island in the middle, reached by wooden boat. Oromo villages farm the crater walls all the way down to the water."
           },
           {
-            "label": "Nairobi, with the giraffes",
+            "label": "Stand in Addis Ababa",
             "lngLat": [
-              36.8583,
-              -1.3733
+              38.762,
+              9.011
             ],
-            "radius": 6000,
-            "note": "Nairobi National Park, the only national park on earth inside a capital city. Giraffes, rhinos, and lions graze with the downtown skyline on the horizon, a few minutes from the airport this coffee flew out of."
+            "radius": 800,
+            "note": "Meskel Square in the middle of Addis Ababa, the capital, which Oromo speakers call Finfinne. Every bag of Ethiopian coffee passes through this city on its way to the port, and the coffee ceremony, three rounds from one pot of beans roasted in front of you, is a daily thing in the houses around this square. Drag to look around; the arrows walk the streets where they exist."
           }
         ]
       }
     },
     {
-      "slug": "finca-vista-hermosa",
-      "name": "Guatemala Huehuetenango Finca Vista Hermosa",
-      "origin": "Agua Dulce, San Pedro Necta, Huehuetenango, Guatemala",
-      "station": "Finca Vista Hermosa · Martinez family",
-      "elevation": "1,600–1,800 masl",
-      "variety": "Bourbon · Caturra",
-      "process": "Washed · 24 to 36 hour ferment · patio dried",
-      "processNote": "The Martinez family runs their own wet mill on the farm, which is rarer than you would think and means nobody else touches the coffee between the tree and the bag. Cherries are picked by hand at full ripeness, pulped, fermented in tanks for a day to a day and a half to loosen the fruit, washed clean, and then sun-dried on patios. It is the classic Guatemalan way, done carefully, and it gives you a sweet, malty, balanced cup with a little winey edge, the kind of coffee you can drink all morning.",
+      "slug": "bali-highlands-blend",
+      "name": "Indonesia Bali Kintamani Highlands Blend",
+      "origin": "Kintamani highlands, Bangli, Bali, Indonesia",
+      "station": "One operation · wet-hulled + natural",
+      "elevation": "1,200–1,500 masl",
+      "variety": "Kintamani arabica",
+      "process": "Wet-hulled and natural · contrast blend",
+      "processNote": "This is a Mokka Java blend from a single volcano. The old idea was to take something fruity and light, the Mokka from Yemen, and blend it with something heavy and dark, the Java, so the cup had both. Here the same operation in Kintamani does both halves itself. One lot is wet-hulled, the Indonesian method where the parchment is stripped while the bean is still wet, which gives that deep earthy body. The other lot is a natural, dried whole in the sun with the fruit on. Blend them and you get fruit riding over something hefty. Roast it light and it is fruity with nut, earth, and chocolate underneath. Roast it dark and it goes smoky and stout-like with heavy bakers chocolate. Fair warning: the fruity natural tones come through at every roast, so if you do not like fruity naturals, pick one of the other two.",
       "notes": [
-        "sweet",
-        "malty",
-        "winey",
-        "nutty"
+        "fruity",
+        "nutty",
+        "earthy",
+        "bakers chocolate"
       ],
       "roastLevel": 3,
       "price": null,
       "soldOut": false,
       "plate": "",
-      "header": "/assets/headers/huehuetenango-guatemala.jpg",
-      "aboutFarm": "Finca Vista Hermosa, which means beautiful view farm, is about eight hours by car from Guatemala City in the mountains of Huehuetenango, up near the Mexican border. Edwin Martinez's grandfather started it in the 1950s, when the roads were barely roads, and Edwin, a third generation agronomist, now runs it with his father. The coffee grows on hillsides so steep they call it impossible terrain, up to 1,800 meters, and that steepness creates pockets of microclimate that slow the cherry down and make a denser, sweeter bean. This lot is Bourbon and Caturra, though the farm also grows Catuai and Pacamara because Edwin likes to see what the land can do.\n\nHuehuetenango is the highest and driest coffee country in Guatemala, under the Cuchumatanes, the tallest mountain range in Central America that is not a volcano. Warm dry wind blows up from the Tehuantepec plain in Mexico and keeps frost off the trees, so coffee here can grow higher than almost anywhere else in the country. The Martinez family has agronomists visit every month and opens those sessions up to their neighbors, most of them small Mayan farmers with their own little mills, which is part of why this corner of the mountains has become famous.",
+      "header": "",
+      "aboutFarm": "Kintamani is the high country in the middle of Bali, on the slopes of Mount Batur, a volcano that is still very much awake. The coffee grows on its old lava and ash at 1,200 to 1,500 meters, under orange and tangerine trees that give it shade and, some people swear, a little of their flavor. The farmers work through Subak Abian, the traditional Balinese collective that organizes a village's dry-land crops the way the famous subak system organizes its rice terraces, with the temple calendar and the water board in the middle of every decision. Kintamani coffee was the first coffee in Indonesia to earn a protected geographical indication, back in 2008.\n\nBoth halves of this blend were grown and handled by the same operation to the same specs, which is the trick. Two coffees from the same hillside, split only by what happened after the cherry came off the tree, then put back together. A blend is usually a compromise. This one is more like a conversation between two versions of the same place.",
       "journey": {
-        "label": "Finca Vista Hermosa · Huehuetenango, Guatemala",
+        "label": "Kintamani · Mount Batur, Bali, Indonesia",
         "lngLat": [
-          -91.76,
-          15.52
+          115.35,
+          -8.26
         ],
-        "zoom": 11.2,
+        "zoom": 11.5,
         "pitch": 62,
-        "bearing": 45,
-        "story": "Huehuetenango is the far northwest corner of Guatemala, where the mountains pile up against the Mexican border. Finca Vista Hermosa clings to the slopes above the town of San Pedro Necta, on terrain the family calls impossible, and the coffee ripens slowly in the high dry air. To the northeast the Cuchumatanes rise to nearly 3,800 meters, the highest ground in Central America that is not a volcano.",
+        "bearing": 30,
+        "story": "Bali is a small island with a very big volcano in the middle of it. Kintamani sits on the southern rim of the Batur caldera, where the coffee grows in volcanic soil under citrus shade at 1,200 to 1,500 meters. Just ahead, the cone of Mount Batur rises out of its lake inside the old crater, and beyond it, on the horizon to the east, Mount Agung stands over the whole island at 3,000 meters.",
         "lookArounds": [
           {
-            "label": "Climb the temples of Tikal",
+            "label": "Look into the Batur caldera",
             "lngLat": [
-              -89.6237,
-              17.222
+              115.3675,
+              -8.2715
             ],
             "radius": 1500,
-            "note": "Tikal National Park, deep in the Petén rainforest in the north of the country. This was one of the great cities of the Maya, home to tens of thousands of people at its height around 1,300 years ago, and Temple IV here is the tallest thing they ever built, over 60 meters of stone rising out of the jungle canopy. Howler monkeys own the soundtrack. It is a full day's drive from the farm, but you did not come this far to skip it."
+            "note": "Penelokan, the viewpoint on the caldera rim above Kintamani. The name means the place to look, and it earns it: the cone of Mount Batur, still steaming after its last eruption in 2000, stands inside a crater 13 kilometers across, with Lake Batur filling the eastern half. The coffee grows on the slopes right behind you."
+          },
+          {
+            "label": "Walk the Tegallalang rice terraces",
+            "lngLat": [
+              115.279,
+              -8.4318
+            ],
+            "radius": 800,
+            "note": "The rice terraces at Tegallalang, north of Ubud, carved into a steep valley and watered by the subak system, a thousand-year-old cooperative of farmers and temples that UNESCO calls a landscape. The same way of organizing a village runs the coffee gardens an hour up the road."
+          },
+          {
+            "label": "Tanah Lot at the edge of the sea",
+            "lngLat": [
+              115.0868,
+              -8.6212
+            ],
+            "radius": 500,
+            "note": "Pura Tanah Lot, the sea temple on a rock off the west coast, cut off from the island at high tide. It is one of seven temples strung along the Bali coast so that each is within sight of the next. Go at sunset if you can."
+          },
+          {
+            "label": "Uluwatu on the cliffs",
+            "lngLat": [
+              115.0849,
+              -8.8291
+            ],
+            "radius": 600,
+            "note": "Pura Luhur Uluwatu, a temple on the cliffs at the southern tip of Bali, 70 meters straight above the Indian Ocean. The monkeys here will take your sunglasses. The kecak fire dance happens at dusk on the cliff edge."
           }
         ]
       }
