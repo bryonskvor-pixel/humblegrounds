@@ -21,12 +21,14 @@
   Bali "northwest, 9,900" (over the pole).
 
 ### Still open
-- **Header art is in.** Bryon attached the three paintings as files on the second try (pasted
-  images arrive inline only, with nothing on disk; attached files land under the session's
-  images folder). Cropped to 4:3 with PIL, progressive JPEG q82: `gigante-colombia.jpg` (San
-  Agustín statue with its cup, full statue), `guji-ethiopia.jpg` (the animals' coffee circle,
-  hare on the rock, monkey's cups at the top), `kintamani-bali.jpg` (crater and lava flows down
-  to the dog; sun and moon fall above the crop).
+- **Header art is in, uncropped.** Bryon attached the three paintings as files on the second try
+  (pasted images arrive inline only, with nothing on disk; attached files land under the session's
+  images folder). He asked for the whole piece, so `.plate-art` in `app/globals.css` no longer
+  forces 4:3: the box takes the image's own shape (`img { width: 100% }`), and only the glyph
+  fallback (`.plate-art:not(:has(img))`) keeps the 4:3 frame. The three files are the full
+  1125x1500 paintings, progressive JPEG q82: `gigante-colombia.jpg`, `guji-ethiopia.jpg`,
+  `kintamani-bali.jpg`. Side effect worth knowing: the cold brew card's square header now shows
+  square instead of cropped to 4:3, and any future header shows at its native ratio.
 - No pano pins again (no Maps key reachable from the cloud container). Ethiopia has no official
   Street View, so the three Oromia stops ride on user 360s; Sanetti got a wide radius on purpose.
 - **Google Maps billing**: in November every look-around rendered inverted with a "For
