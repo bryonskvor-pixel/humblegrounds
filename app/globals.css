@@ -401,8 +401,9 @@ button {
   background: rgba(143, 160, 122, 0.13);
 }
 
+/* The art box takes the painting's own shape, so the whole piece shows.
+   Only the glyph fallback (no image yet) keeps a fixed 4:3 frame. */
 .plate-art {
-  aspect-ratio: 4 / 3;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -411,8 +412,12 @@ button {
   overflow: hidden;
 }
 
+.plate-art:not(:has(img)) {
+  aspect-ratio: 4 / 3;
+}
+
 .plate-art img {
-  max-width: 100%;
+  width: 100%;
   height: auto;
   display: block;
 }
