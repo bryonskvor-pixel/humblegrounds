@@ -21,12 +21,12 @@
   Bali "northwest, 9,900" (over the pole).
 
 ### Still open
-- **Header art pending.** Bryon pasted three paintings into chat (Bali: split day/night volcano
-  erupting strawberries and chocolate with a Kintamani dog; Ethiopia: Oromo-fable animals
-  drinking coffee under a tree; Colombia: San Agustín statues holding a cup) but they arrived as
-  inline images, not files, so nothing landed on disk. All three `header` fields are `""` until
-  the files come through. Planned names: `gigante-colombia.jpg`, `guji-ethiopia.jpg`,
-  `kintamani-bali.jpg`, 4:3 crops, progressive JPEG q82, like last month.
+- **Header art is in.** Bryon attached the three paintings as files on the second try (pasted
+  images arrive inline only, with nothing on disk; attached files land under the session's
+  images folder). Cropped to 4:3 with PIL, progressive JPEG q82: `gigante-colombia.jpg` (San
+  Agustín statue with its cup, full statue), `guji-ethiopia.jpg` (the animals' coffee circle,
+  hare on the rock, monkey's cups at the top), `kintamani-bali.jpg` (crater and lava flows down
+  to the dog; sun and moon fall above the crop).
 - No pano pins again (no Maps key reachable from the cloud container). Ethiopia has no official
   Street View, so the three Oromia stops ride on user 360s; Sanetti got a wide radius on purpose.
 - **Google Maps billing**: in November every look-around rendered inverted with a "For
